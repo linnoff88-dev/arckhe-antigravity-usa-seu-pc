@@ -35,7 +35,7 @@ O `doctor` deve mostrar `[ok]` em "display server: X11" e em "AT-SPI". Num servi
 3. Ainda no servidor, baixe o kit:
 
    ```bash
-   git clone https://github.com/inematds/antigravity-usa-seu-pc && cd antigravity-usa-seu-pc
+   git clone https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc && cd antigravity-usa-seu-pc
    ```
 
 4. Ligue a tela virtual: `bash kit/tela-virtual.sh`. Confira com `. ~/.cache/cua-tela/env && cua-driver doctor`. Para desligar depois: `bash kit/tela-virtual.sh parar`.

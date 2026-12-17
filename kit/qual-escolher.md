@@ -9,6 +9,6 @@
 | Montagem | instala e liga duas peças | já vem no app |
 
 Conferido em 16/12/2026 em antigravity.google/pricing, github.com/trycua/cua e openai.com/index/meet-skydive.
-Kit do Skydive: https://inematds.github.io/skydive/guia/
+Kit do Skydive: https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/
 
 **Antes dos dois:** se o app tem exportação, atalho ou uma IA que já lê o arquivo direto, use isso. Clicar na tela é mais lento e erra mais fácil; serve para app que não dá outro caminho.

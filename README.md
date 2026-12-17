@@ -1,6 +1,6 @@
-# Antigravity usa o seu computador — kit grátis do INEMA
+# Antigravity usa o seu computador — kit grátis do ARCKHÉ AI
 
-[![Antigravity usa o seu computador](guia/assets/banner.jpg)](https://inematds.github.io/antigravity-usa-seu-pc/guia/)
+[![Antigravity usa o seu computador](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,20 +10,20 @@ O Antigravity é o app de agentes de IA do Google. Com o Cua Driver, um programa
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/antigravity-usa-seu-pc/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Pedido para colar na sua IA
 
 ```text
-Leia o repositório https://github.com/inematds/antigravity-usa-seu-pc (o README e a pasta kit). Me explique em linguagem simples o que ele faz, o que ele não faz e os riscos. Não instale nem mude nada antes do meu sim. Com o meu sim: veja se eu tenho o Python 3, o Antigravity e o Cua Driver; se faltar algum, me mostre como a página oficial manda instalar e espere o meu sim. Baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois ligue os dois no nível "olhar", mostrando antes o que vai mudar, e me diga como reiniciar a conexão no Antigravity. Quando eu confirmar que funcionou, passe para o nível "ajudar", me lembre de reiniciar a conexão de novo e me dê o pedido pronto do primeiro teste: escrever "Olá" no editor de texto.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc (o README e a pasta kit). Me explique em linguagem simples o que ele faz, o que ele não faz e os riscos. Não instale nem mude nada antes do meu sim. Com o meu sim: veja se eu tenho o Python 3, o Antigravity e o Cua Driver; se faltar algum, me mostre como a página oficial manda instalar e espere o meu sim. Baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois ligue os dois no nível "olhar", mostrando antes o que vai mudar, e me diga como reiniciar a conexão no Antigravity. Quando eu confirmar que funcionou, passe para o nível "ajudar", me lembre de reiniciar a conexão de novo e me dê o pedido pronto do primeiro teste: escrever "Olá" no editor de texto.
 ```
 
 ## Usar sem instalar e onde baixar
 
-- **Quer só entender?** O [guia](https://inematds.github.io/antigravity-usa-seu-pc/guia/) mostra como funciona, os limites e os riscos.
-- **Onde baixar?** Não há instalador do kit: é uma pasta de arquivos Python em https://github.com/inematds/antigravity-usa-seu-pc
+- **Quer só entender?** O [guia](https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/) mostra como funciona, os limites e os riscos.
+- **Onde baixar?** Não há instalador do kit: é uma pasta de arquivos Python em https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc
 
 ## O processo, do início ao fim (8 passos)
 
@@ -31,7 +31,7 @@ Leia o repositório https://github.com/inematds/antigravity-usa-seu-pc (o README
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/antigravity-usa-seu-pc && cd antigravity-usa-seu-pc` | 🤖 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc && cd antigravity-usa-seu-pc` | 🤖 |
 | 2 | Testar | `python3 -m unittest discover -s tests -t .` → `Ran 12 tests … OK` | ⚙️ |
 | 3 | Instalar o Antigravity e o Cua Driver | páginas oficiais: https://antigravity.google/download e https://cua.ai/docs/cua-driver/quickstart | 🧠 |
 | 4 | Ver o que falta | `python3 -m controle checar` | ⚙️ |
@@ -100,4 +100,4 @@ O que aprendemos no teste está em [`kit/linux-e-servidor.md`](kit/linux-e-servi
 
 [Antigravity: MCP](https://antigravity.google/docs/mcp) · [permissões](https://antigravity.google/docs/permissions) · [planos](https://antigravity.google/pricing) · [Cua Driver](https://github.com/trycua/cua) · [início rápido](https://cua.ai/docs/cua-driver/quickstart)
 
-O kit não é oficial do Google nem da Cua. Grátis em https://inema.club · Licença MIT.
+O kit não é oficial do Google nem da Cua. Grátis em https://arckhe · Licença MIT.

@@ -1,6 +1,6 @@
-# Antigravity uses your computer — a free kit from INEMA
+# Antigravity uses your computer — a free kit from ARCKHÉ AI
 
-[![Antigravity uses your computer](guia/assets/banner-en.jpg)](https://inematds.github.io/antigravity-usa-seu-pc/guia/en/)
+[![Antigravity uses your computer](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,20 +10,20 @@ Antigravity is Google’s AI agent app. With Cua Driver, an open-source program 
 
 ## 📖 User guide
 
-Full guide **https://inematds.github.io/antigravity-usa-seu-pc/guia/en/**
+Full guide **https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/en/**
 
 Build from scratch with [PLAYBOOK.md](PLAYBOOK.md).
 
 ## Prompt to paste into your AI
 
 ```text
-Read the repository at https://github.com/inematds/antigravity-usa-seu-pc, including the README and the kit folder. Explain in plain language what it does, what it doesn’t do, and what the risks are. Wait for my approval before installing or changing anything. Once I approve, check whether I have Python 3, Antigravity, and Cua Driver. If anything is missing, show me the installation instructions from the official site and wait for my approval. Download the kit into a folder of mine, run the tests, and show me that they passed. Then connect Antigravity and Cua Driver at the "olhar" (look only) level. Show me what will change before you make the change, and tell me how to restart the connection in Antigravity. Once I confirm it worked, switch to the "ajudar" (help with clicks and typing) level, remind me to restart the connection again, and give me a ready-to-use prompt for the first test: type "Hello" in the text editor.
+Read the repository at https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc, including the README and the kit folder. Explain in plain language what it does, what it doesn’t do, and what the risks are. Wait for my approval before installing or changing anything. Once I approve, check whether I have Python 3, Antigravity, and Cua Driver. If anything is missing, show me the installation instructions from the official site and wait for my approval. Download the kit into a folder of mine, run the tests, and show me that they passed. Then connect Antigravity and Cua Driver at the "olhar" (look only) level. Show me what will change before you make the change, and tell me how to restart the connection in Antigravity. Once I confirm it worked, switch to the "ajudar" (help with clicks and typing) level, remind me to restart the connection again, and give me a ready-to-use prompt for the first test: type "Hello" in the text editor.
 ```
 
 ## Explore without installing and find the download
 
-- **Just want to understand how it works?** The [guide](https://inematds.github.io/antigravity-usa-seu-pc/guia/en/) explains how it works, its limits, and the risks.
-- **Where can I download it?** The kit comes as a folder of Python files at https://github.com/inematds/antigravity-usa-seu-pc. It has no installer.
+- **Just want to understand how it works?** The [guide](https://linnoff88-dev.github.io/arckhe-antigravity-usa-seu-pc/guia/en/) explains how it works, its limits, and the risks.
+- **Where can I download it?** The kit comes as a folder of Python files at https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc. It has no installer.
 
 ## The process from start to finish (8 steps)
 
@@ -31,7 +31,7 @@ Read the repository at https://github.com/inematds/antigravity-usa-seu-pc, inclu
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/antigravity-usa-seu-pc && cd antigravity-usa-seu-pc` | 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-antigravity-usa-seu-pc && cd antigravity-usa-seu-pc` | 🤖 |
 | 2 | Run the tests | `python3 -m unittest discover -s tests -t .` → `Ran 12 tests … OK` | ⚙️ |
 | 3 | Install Antigravity and Cua Driver | Official pages at https://antigravity.google/download and https://cua.ai/docs/cua-driver/quickstart | 🧠 |
 | 4 | Check what’s missing | `python3 -m controle checar` | ⚙️ |
@@ -100,4 +100,4 @@ See [`kit/linux-e-servidor.md`](kit/linux-e-servidor.md) for what we learned. **
 
 [Antigravity MCP documentation](https://antigravity.google/docs/mcp) · [Permissions](https://antigravity.google/docs/permissions) · [Plans](https://antigravity.google/pricing) · [Cua Driver](https://github.com/trycua/cua) · [Quickstart](https://cua.ai/docs/cua-driver/quickstart)
 
-This is an unofficial kit from INEMA. Free at https://inema.club · MIT License.
+This is an unofficial kit from ARCKHÉ AI. Free at https://arckhe · MIT License.
